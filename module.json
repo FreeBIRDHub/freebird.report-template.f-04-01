@@ -1,0 +1,106 @@
+{
+  "module_id": "freebird.report-template.f-04-01",
+  "module_type": "non_reference_report_template",
+  "dependency_types": {
+    "references": [
+      "freebird.non-reference-definition-extensions.finrep",
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared"
+    ],
+    "derived_from": []
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Non-reference rendering metadata for f-04-01.",
+    "v1.1.0 (2026-12-23): the content of freebird.report-template.f-04-01-ecb v1.0.0 (commit 73e9d9ddc63a422df56ac763f3706c82ce88220c), which the BIRD release REL_RD20260301_CT202610291646 generated and freebird.workspace.finrep-all pins, published under this module's own name. Every artefact is byte-identical to that commit; dependencies on renamed modules name them without the -ecb suffix. It replaces this module's earlier content (v1.0.0, commit d9150a55a8b294f1815971e94fc00d56d9553c05, from the eil67 line), which only freebird.report-release.corep_finrep, now archived, pinned. freebird.report-template.f-04-01-ecb is archived."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item_to_header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 53,
+      "rows_written": 53,
+      "sha256": "16bd84dd1b5619210ac6ac90bccf29e90f159911ce7c337d5104ae3b58c854f4"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_to_table",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "485ab37181db5291a01f6547c4cccffb8cad8232eb9352679e4e5f1f15b87192"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/header.csv",
+      "output_file": "artefacts/smcubes_artefacts/header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 20,
+      "rows_written": 20,
+      "sha256": "3942c13810f553aa0f44feca2ae57659a6a578f4df6cf55c6e76d37bf30a0293"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "output_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "rendering_table",
+      "row_selector": "rows selected by report table",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "sha256": "4dbe5127354adcaba0816931c5855b1e39be615584660b85c2ea869b4726fc55"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "output_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "table_cell",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 19,
+      "rows_written": 19,
+      "sha256": "cfc8a0022f3d2d44b34b0d2b06232f2b0247a49b9593d497cb26761afd3b7c8e"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "output_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "table_header",
+      "row_selector": "rows selected by owning report table",
+      "rows_expected": 20,
+      "rows_written": 20,
+      "sha256": "e5bbe40dfb63bd27019b48229ca0b8da87d8677f45188e84e73da8511f62e5ed"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.non-reference-definition-extensions.finrep": "v1.3.0",
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-04-01",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.report-template.f-04-01"
+  },
+  "artefact_paths": "module",
+  "content_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-04-01-ecb",
+    "branch": "v1.0.0",
+    "commit": "73e9d9ddc63a422df56ac763f3706c82ce88220c",
+    "path": "."
+  }
+}
